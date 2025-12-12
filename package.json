@@ -5,8 +5,25 @@
   "main": "server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node server.js"
+    "start": "node server.js",
+    "dev": "nodemon server.js"
   },
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/E1spencer/week2-node-express-betechified.git"
+  },
+  "keywords": [],
+  "bugs": {
+    "url": "https://github.com/E1spencer/week2-node-express-betechified/issues"
+  },
+  "homepage": "https://github.com/E1spencer/week2-node-express-betechified#readme",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
 }
